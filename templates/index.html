@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySphere - Student Study Hub</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="/" class="logo">StudySphere</a>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/subjects">Subjects</a>
+            <a href="/notes">Notes</a>
+            <a href="/assignments">Assignments</a>
+            <a href="/quiz">Quiz</a>
+            <a href="/studyplanner">Planner</a>
+            <a href="/about">About</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <p class="tagline">WELCOME TO STUDYSPHERE</p>
+        <h1>Learn Better.<br>Achieve More.</h1>
+
+        <p>
+            Your one-stop platform for study notes,
+            assignments, online quizzes and study planning.
+        </p>
+
+        <a href="/subjects" class="btn">Explore Subjects</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Everything You Need to Study</h2>
+    <p class="subtitle">Organize your learning in one place.</p>
+
+    <div class="card-container">
+
+        <div class="card">
+            <div class="card-icon">📚</div>
+            <h3>Study Notes</h3>
+            <p>Access useful notes and resources.</p>
+            <a href="/notes">Explore Notes →</a>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">💻</div>
+            <h3>Subjects</h3>
+            <p>Explore different academic subjects.</p>
+            <a href="/subjects">View Subjects →</a>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">📝</div>
+            <h3>Assignments</h3>
+            <p>Manage your academic tasks.</p>
+            <a href="/assignments">View Assignments →</a>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🎯</div>
+            <h3>Online Quiz</h3>
+            <p>Test your knowledge with quizzes.</p>
+            <a href="/quiz">Start Quiz →</a>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">📅</div>
+            <h3>Study Planner</h3>
+            <p>Plan your daily study activities.</p>
+            <a href="/studyplanner">Make Schedule →</a>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🌟</div>
+            <h3>About Us</h3>
+            <p>Learn about our educational platform.</p>
+            <a href="/about">Read More →</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="quote-section">
+    <h2>Small Steps Every Day Lead to Big Success.</h2>
+    <p>Stay focused, keep learning and achieve your goals!</p>
+</section>
+
+<footer>
+    <h3>StudySphere</h3>
+    <p>Your Smart Learning Hub</p>
+    <p>© 2026 StudySphere. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

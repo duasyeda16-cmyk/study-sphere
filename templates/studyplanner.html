@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner | StudySphere</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+<nav class="navbar">
+    <a href="/" class="logo">StudySphere</a>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/subjects">Subjects</a>
+        <a href="/notes">Notes</a>
+        <a href="/assignments">Assignments</a>
+        <a href="/quiz">Quiz</a>
+        <a href="/studyplanner">Planner</a>
+        <a href="/about">About</a>
+    </div>
+</nav>
+</header>
+
+<section class="section">
+    <h2>My Study Planner</h2>
+    <p class="subtitle">Plan your day and manage your study goals.</p>
+
+    <div class="card" style="max-width:600px; margin:auto;">
+
+        <h3>Add Your Study Task</h3>
+
+        <input type="text" id="taskInput"
+        placeholder="Enter your study task"
+        style="width:100%; padding:13px; margin:20px 0; border:1px solid #ccc; border-radius:7px;">
+
+        <button class="btn" onclick="addTask()">Add Task</button>
+
+        <h3 style="margin-top:30px;">My Daily Tasks</h3>
+
+        <ul id="taskList" style="text-align:left; padding:20px;"></ul>
+
+    </div>
+</section>
+
+<footer>
+    <h3>StudySphere</h3>
+    <p>Your Smart Learning Hub</p>
+    <p>© 2026 StudySphere. All Rights Reserved.</p>
+</footer>
+
+<script>
+function addTask() {
+
+    let input = document.getElementById("taskInput");
+    let task = input.value.trim();
+
+    if (task === "") {
+        alert("Please enter a task!");
+        return;
+    }
+
+    let li = document.createElement("li");
+    li.textContent = task + " ";
+
+    let btn = document.createElement("button");
+    btn.textContent = "Done";
+    btn.style.marginLeft = "10px";
+
+    btn.onclick = function() {
+        li.style.textDecoration = "line-through";
+        btn.remove();
+    };
+
+    li.appendChild(btn);
+    document.getElementById("taskList").appendChild(li);
+
+    input.value = "";
+}
+</script>
+
+</body>
+</html>

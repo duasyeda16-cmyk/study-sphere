@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Quiz | StudySphere</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+<nav class="navbar">
+    <a href="/" class="logo">StudySphere</a>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/subjects">Subjects</a>
+        <a href="/notes">Notes</a>
+        <a href="/assignments">Assignments</a>
+        <a href="/quiz">Quiz</a>
+        <a href="/studyplanner">Planner</a>
+        <a href="/about">About</a>
+    </div>
+</nav>
+</header>
+
+<section class="section">
+    <h2>Test Your Knowledge</h2>
+    <p class="subtitle">Answer the following programming questions.</p>
+
+    <div class="card" style="max-width:650px; margin:auto; text-align:left;">
+
+        <h3>Question 1</h3>
+        <p>Which language are we using for programming?</p>
+
+        <label><input type="radio" name="q1" value="a"> HTML</label><br>
+        <label><input type="radio" name="q1" value="b"> Python</label><br>
+        <label><input type="radio" name="q1" value="c"> CSS</label><br>
+
+        <hr style="margin:20px 0;">
+
+        <h3>Question 2</h3>
+        <p>Which function adds an element to a Python list?</p>
+
+        <label><input type="radio" name="q2" value="a"> append()</label><br>
+        <label><input type="radio" name="q2" value="b"> remove()</label><br>
+        <label><input type="radio" name="q2" value="c"> clear()</label><br>
+
+        <hr style="margin:20px 0;">
+
+        <h3>Question 3</h3>
+        <p>Which loop repeats while a condition is true?</p>
+
+        <label><input type="radio" name="q3" value="a"> if</label><br>
+        <label><input type="radio" name="q3" value="b"> print</label><br>
+        <label><input type="radio" name="q3" value="c"> while</label><br>
+
+        <br>
+
+        <button class="btn" onclick="checkQuiz()">Submit Quiz</button>
+
+        <h3 id="result" style="margin-top:20px;"></h3>
+
+    </div>
+</section>
+
+<footer>
+    <h3>StudySphere</h3>
+    <p>Your Smart Learning Hub</p>
+    <p>© 2026 StudySphere. All Rights Reserved.</p>
+</footer>
+
+<script>
+function checkQuiz() {
+
+    let score = 0;
+
+    if (document.querySelector('input[name="q1"]:checked')?.value === "b") {
+        score++;
+    }
+
+    if (document.querySelector('input[name="q2"]:checked')?.value === "a") {
+        score++;
+    }
+
+    if (document.querySelector('input[name="q3"]:checked')?.value === "c") {
+        score++;
+    }
+
+    document.getElementById("result").innerHTML =
+        "Your Score: " + score + " / 3";
+}
+</script>
+
+</body>
+</html>
